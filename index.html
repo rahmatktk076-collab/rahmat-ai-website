@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07110d">
+<meta name="description" content="Meet Rahmat AI — your personal AI assistant for intelligent chat and voice conversations.">
+<title>Rahmat AI — Your Personal AI Assistant</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Arial,sans-serif;
+  background:#07110d;
+  color:#f2fff7;
+  line-height:1.6;
+}
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 8%;border-bottom:1px solid #183528;
+}
+.logo{font-size:25px;font-weight:bold;color:#39e58c}
+nav a{color:#d7e9df;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{
+  min-height:75vh;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  padding:70px 20px;
+  background:radial-gradient(ellipse at center,#123b27 0%,#07110d 65%);
+}
+.tag{
+  color:#39e58c;border:1px solid #26794c;border-radius:30px;
+  padding:7px 16px;font-size:13px;margin-bottom:24px;
+}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.1}
+h1 span{color:#39e58c}
+.hero p{max-width:600px;color:#b9cfc1;margin:24px 0;font-size:17px}
+.btn{
+  display:inline-block;padding:13px 24px;border-radius:9px;
+  text-decoration:none;font-weight:bold;margin:6px;
+}
+.primary{background:#39e58c;color:#06130b}
+.secondary{border:1px solid #39e58c;color:#39e58c}
+section{padding:75px 8%;text-align:center}
+.section-title{font-size:34px;margin-bottom:12px}
+.section-desc{color:#a9c0b2;margin-bottom:35px}
+.features{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;text-align:left;
+}
+.feature{
+  background:#0d1d14;border:1px solid #1d3c2a;
+  padding:25px;border-radius:14px;
+}
+.feature h3{color:#39e58c;margin-bottom:10px}
+.feature p{color:#b9cfc1;font-size:14px}
+.updates{background:#0a1710}
+.update-card{
+  max-width:650px;margin:auto;background:#102319;
+  border:1px solid #244a33;padding:25px;border-radius:14px;
+}
+.update-card p{color:#b9cfc1}
+footer{
+  text-align:center;padding:30px 15px;
+  border-top:1px solid #183528;color:#8da999;font-size:13px;
+}
+@media(max-width:600px){
+  header{padding:18px 5%;flex-direction:column;gap:12px}
+  nav a{margin:0 8px}
+  section{padding:55px 6%}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">RAHMAT AI</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+    <a href="#updates">Updates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">YOUR PERSONAL AI ASSISTANT</div>
+  <h1>Meet <span>Rahmat AI</span></h1>
+  <p>
+    A smarter way to chat, talk and interact with AI.
+    Your personal assistant, designed to make everyday tasks easier.
+  </p>
+  <div>
+    <a class="btn primary" href="#features">Explore Features</a>
+    <a class="btn secondary" href="#updates">Latest Updates</a>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Powerful Features</h2>
+  <p class="section-desc">Discover what Rahmat AI can do.</p>
+
+  <div class="features">
+    <article class="feature">
+      <h3>AI Chat</h3>
+      <p>Ask questions, get explanations and create useful content with AI.</p>
+    </article>
+    <article class="feature">
+      <h3>Voice Conversations</h3>
+      <p>Talk with your AI assistant through natural voice conversations.</p>
+    </article>
+    <article class="feature">
+      <h3>Memory</h3>
+      <p>Designed to help keep useful conversation context available.</p>
+    </article>
+    <article class="feature">
+      <h3>Phone Controls</h3>
+      <p>More phone-control capabilities are planned for future updates.</p>
+    </article>
+  </div>
+</section>
+
+
+<section id="download">
+  <h2 class="section-title">Download Rahmat AI</h2>
+  <p class="section-desc">
+    Bring your personal AI assistant to your Android device.
+  </p>
+  <div class="update-card">
+    <h3>Rahmat AI for Android</h3>
+    <p>Download the official Rahmat AI Android application.</p>
+    <a class="btn primary" href="downloads/RahmatAI.apk" download="RahmatAI.apk"><span>Download APK</span></a>
+  </div>
+</section>
+
+<section class="updates" id="updates">
+  <h2 class="section-title">Latest Updates</h2>
+  <p class="section-desc">News and announcements from Rahmat AI.</p>
+  <div class="update-card">
+    <h3>Welcome to Rahmat AI</h3>
+    <p>Our official website is being prepared. More announcements and app information will appear here.</p>
+  </div>
+</section>
+
+
+<section id="about">
+  <h2 class="section-title">About Rahmat AI</h2>
+  <p class="section-desc">
+    Rahmat AI is a personal AI assistant project designed to make
+    AI conversations, voice interaction and everyday assistance easier.
+  </p>
+  <p style="color:#39e58c;font-weight:bold">
+    Your Personal AI Assistant
+  </p>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Get in Touch</h2>
+  <p class="section-desc">Have a question or need help? Contact Rahmat AI support.</p>
+  <p>
+    <a href="mailto:rahmatktk076@gmail.com"
+       style="color:#39e58c;font-weight:bold;text-decoration:none">
+       rahmatktk076@gmail.com
+    </a>
+  </p>
+</section>
+</main>
+
+<footer>
+  © <span id="year"></span> Rahmat AI. All rights reserved.<br><a href="about.html" style="color:#39e58c">About</a> | <a href="privacy.html" style="color:#39e58c">Privacy Policy</a>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
